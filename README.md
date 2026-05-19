@@ -63,5 +63,6 @@ Analytics / BI / ML
 **🧠 Conclusion**
 This project showcases how raw, unstructured data from source systems can be transformed into high-quality, analytics-ready datasets using modern data engineering practices and architecture.
 
+<img width="532" height="247" alt="image" src="https://github.com/user-attachments/assets/e9894398-75ac-478f-92e5-1a39d9ff5c6b" />
 
 
